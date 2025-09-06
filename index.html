@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Платформа для тестирования</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-container">
+        <!-- Экран приветствия -->
+        <div id="welcome-view">
+            <div class="view-content">
+                <h1>Платформа для тестирования</h1>
+                <p>Введите ваше имя, чтобы начать</p>
+                <form id="welcome-form">
+                    <input type="text" id="student-name-input" placeholder="Имя студента" required autocomplete="name">
+                    <button type="submit">Начать</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Экран выбора теста -->
+        <div id="test-selection-view" class="hidden">
+             <header class="app-header">
+                <h1 id="welcome-message"></h1>
+                <button id="show-stats-button">Статистика</button>
+            </header>
+            <div id="test-list">
+                <!-- Карточки тестов будут добавлены сюда -->
+            </div>
+        </div>
+
+        <!-- Экран теста -->
+        <div id="quiz-view" class="hidden">
+            <header class="quiz-header">
+                 <h2 id="quiz-title"></h2>
+                 <div id="timer-display">01:00</div>
+                 <button id="back-to-tests-button">К списку тестов</button>
+            </header>
+            <div id="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+            <p id="question-counter"></p>
+            <div id="question-container">
+                <p id="question-text"></p>
+                <div id="answers-container">
+                    <!-- Варианты ответов -->
+                </div>
+                <p id="explanation-text" class="explanation-text hidden"></p>
+            </div>
+            <div class="quiz-navigation">
+                <button id="prev-question-button">Назад</button>
+                <button id="next-question-button">Далее</button>
+            </div>
+        </div>
+
+        <!-- Экран результатов -->
+        <div id="results-view" class="hidden">
+            <div class="view-content">
+                <h1>Результаты теста</h1>
+                <p id="score-text"></p>
+                <p id="result-message"></p>
+                <button id="return-to-selection-button">Вернуться к тестам</button>
+            </div>
+        </div>
+
+        <!-- Экран статистики -->
+        <div id="stats-view" class="hidden">
+            <header class="app-header">
+                <h1>Статистика прохождения</h1>
+                <button id="back-to-tests-from-stats-button">К списку тестов</button>
+            </header>
+            <div id="stats-table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Имя</th>
+                            <th>Тест</th>
+                            <th>Результат</th>
+                            <th>Дата</th>
+                        </tr>
+                    </thead>
+                    <tbody id="stats-table-body">
+                        <!-- Данные статистики -->
+                    </tbody>
+                </table>
+            </div>
+             <button id="clear-stats-button">Очистить статистику</button>
+        </div>
+
+        <!-- Modal выбора сложности -->
+        <div id="difficulty-modal" class="modal-overlay hidden">
+            <div class="modal-content">
+                <h2>Выберите уровень сложности</h2>
+                <div id="difficulty-selection-buttons">
+                    <button class="difficulty-button" data-difficulty="beginner">Начальный</button>
+                    <button class="difficulty-button" data-difficulty="intermediate">Средний</button>
+                    <button class="difficulty-button" data-difficulty="advanced">Продвинутый</button>
+                </div>
+                <button id="cancel-difficulty-selection">Отмена</button>
+            </div>
+        </div>
+
+    </div>
+    <script type="module" src="index.tsx"></script>
+</body>
+</html>
