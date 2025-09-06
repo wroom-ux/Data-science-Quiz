@@ -38,7 +38,10 @@
         <div id="quiz-view" class="hidden">
             <header class="quiz-header">
                  <h2 id="quiz-title"></h2>
-                 <div id="timer-display">01:00</div>
+                 <div class="quiz-controls">
+                    <button id="toggle-speech-button" title="Озвучить вопрос">🔊</button>
+                    <div id="timer-display">01:00</div>
+                 </div>
                  <button id="back-to-tests-button">К списку тестов</button>
             </header>
             <div id="progress-bar-container">
@@ -97,9 +100,9 @@
             <div class="modal-content">
                 <h2>Выберите уровень сложности</h2>
                 <div id="difficulty-selection-buttons">
-                    <button class="difficulty-button" data-difficulty="beginner">Начальный</button>
-                    <button class="difficulty-button" data-difficulty="intermediate">Средний</button>
-                    <button class="difficulty-button" data-difficulty="advanced">Продвинутый</button>
+                    <button class="difficulty-button" data-difficulty="junior">Начальный (Junior)</button>
+                    <button class="difficulty-button" data-difficulty="middle">Средний (Middle)</button>
+                    <button class="difficulty-button" data-difficulty="senior">Продвинутый (Senior)</button>
                 </div>
                 <button id="cancel-difficulty-selection">Отмена</button>
             </div>

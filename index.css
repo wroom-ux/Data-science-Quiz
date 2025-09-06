@@ -148,6 +148,26 @@ button:active {
     margin: 0;
 }
 
+.quiz-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+#toggle-speech-button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0;
+    color: var(--text-color);
+    transition: opacity 0.2s;
+}
+
+#toggle-speech-button.speech-off {
+    opacity: 0.5;
+}
+
 #timer-display {
     font-size: 1.25rem;
     font-weight: 700;
